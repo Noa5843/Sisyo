@@ -5,16 +5,16 @@
 <h1 align="center">Sisyo</h1>
 
 <p align="center">
-  Une todo-list simple pour organiser tes journées avec tes potes.
+  A simple to-do list to organize your days with your friends.
 </p>
 
 <p align="center">
   <a href="https://github.com/Noa5843/Sisyo/releases/latest">
-    <img src="https://img.shields.io/github/v/release/Noa5843/Sisyo?label=Télécharger&style=for-the-badge" alt="Télécharger">
+    <img src="https://img.shields.io/github/v/release/Noa5843/Sisyo?label=Download&style=for-the-badge" alt="Download">
   </a>
 </p>
 
-<h2>Captures d'écran</h2>
+<h2>Screenshots</h2>
 
 <p align="center">
   <img src="screenshots/1.png" width="250">
@@ -33,11 +33,11 @@
 <h2>Installation</h2>
 
 <ol>
-  <li>Télécharge l'APK depuis la <a href="https://github.com/Noa5843/Sisyo/releases/latest">dernière release</a></li>
-  <li>Autorise l'installation depuis des sources inconnues si Android le demande</li>
-  <li>Ouvre le fichier et installe</li>
+  <li>Download the APK from the <a href="https://github.com/Noa5843/Sisyo/releases/latest">latest release</a></li>
+  <li>Allow installation from unknown sources if Android asks you to</li>
+  <li>Open the file and install</li>
 </ol>
 
-<h2>Configuration requise</h2>
+<h2>Requirements</h2>
 
-<p>Android 8.0 ou plus récent</p>
+<p>Android 8.0 or newer</p>
